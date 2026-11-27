@@ -20,6 +20,7 @@
   header{position:sticky;top:0;z-index:20;background:rgba(10,15,31,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
   header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
   .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}
+  .logo span{white-space:nowrap}
   .logo i{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-style:normal;font-size:15px;color:#06101f;background:linear-gradient(135deg,var(--blue),var(--cyan))}
   .logo img{height:38px}
   nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
@@ -27,16 +28,14 @@
   nav a:hover{color:var(--fg)}
   nav a.active{color:#fff;background:rgba(75,139,255,.12);border-color:#2b4a8a}
   #menu{display:none;background:none;border:1px solid var(--line);color:var(--fg);border-radius:10px;padding:7px 12px;font-size:17px;cursor:pointer}
-  @media(max-width:860px){
+  @media(max-width:960px){
     #menu{display:block}
     nav{position:absolute;left:0;right:0;top:76px;background:var(--bg2);border-bottom:1px solid var(--line);display:none}
     nav.open{display:block}
     nav ul{flex-direction:column;padding:10px 28px}
     header .nav-cta{display:none}
   }
-  @media(max-width:480px){.wrap{padding:0 18px}.box,.ccard{padding:20px}.btn{padding:12px 20px}}
-  .logo span{white-space:nowrap}
-  @media(max-width:420px){.logo span{font-size:16px}}
+  @media(max-width:480px){.wrap{padding:0 18px}.box,.ccard{padding:20px}.btn{padding:12px 20px}.logo span{font-size:16px}}
 
   /* buttons */
   .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 26px;border-radius:12px;font-weight:700;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;transition:transform .15s,box-shadow .2s,border-color .2s,background .2s;margin:0 10px 12px 0}
@@ -62,7 +61,7 @@
   .avatar{position:relative;aspect-ratio:1;max-width:380px;width:100%;justify-self:center;border-radius:30px;border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;animation:float 5s ease-in-out infinite;box-shadow:0 30px 80px -30px rgba(75,139,255,.5);
     background:radial-gradient(circle at 25% 20%,rgba(75,139,255,.3),transparent 60%),radial-gradient(circle at 80% 90%,rgba(34,211,238,.25),transparent 55%),var(--card)}
   .avatar span{font-size:110px;font-weight:800;letter-spacing:-.05em}
-  .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+  .avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
   .avatar em{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-style:normal;font-size:13px;color:var(--mute)}
   @media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:48px;gap:36px}.avatar{max-width:260px;order:-1}}
 
@@ -74,12 +73,12 @@
   .sub{color:var(--mute);margin:0 0 40px;max-width:620px;font-size:17px}
 
   /* about */
-  .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
-  .pcard{position:relative;border:1px solid var(--line);border-radius:28px;padding:12px;background:var(--card);box-shadow:0 30px 80px -40px rgba(75,139,255,.6)}
+  .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .pcard{position:relative;border:1px solid var(--line);border-radius:28px;padding:12px;background:var(--card);box-shadow:0 30px 80px -40px rgba(75,139,255,.6);position:sticky;top:100px}
   .pcard .in{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;display:grid;place-items:center;
     background:radial-gradient(circle at 30% 15%,rgba(75,139,255,.35),transparent 60%),radial-gradient(circle at 80% 95%,rgba(34,211,238,.28),transparent 55%),#0b1226}
   .pcard .in>span{font-size:120px;font-weight:800;letter-spacing:-.05em}
-  .pcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+  .pcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 78%}
   .pcard .cap{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 20px;background:linear-gradient(transparent,rgba(5,9,20,.92))}
   .pcard .cap small{display:block;color:var(--cyan);font-size:14px}
   .pcard .cap b{font-size:22px}
@@ -87,7 +86,14 @@
   .pcard .float b{display:block;color:var(--cyan);font-size:14px}
   .about h3{font-size:clamp(26px,3.6vw,38px);line-height:1.2;margin:8px 0 22px;font-weight:800}
   .about p{color:var(--mute);margin:0 0 16px}
-  @media(max-width:860px){.about{grid-template-columns:1fr;gap:44px}.pcard{max-width:360px}.pcard .float{right:10px}}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+  .fact small{display:block;color:var(--blue);font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+  .fact span{font-size:14px}
+  .objective{border:1px solid #2b4a8a;background:rgba(75,139,255,.07);border-radius:16px;padding:18px 22px;margin:0 0 26px}
+  .objective b{display:block;color:var(--cyan);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+  .objective p{margin:0}
+  @media(max-width:860px){.about{grid-template-columns:1fr;gap:44px}.pcard{max-width:360px;position:relative;top:0}.pcard .float{right:10px}.facts{grid-template-columns:1fr}}
 
   /* skills */
   .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;align-items:start}
@@ -98,15 +104,15 @@
   .box .top p{margin:0;color:var(--mute);font-size:14px}
   .ico{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;border:1px solid #2b4a8a;background:rgba(75,139,255,.1);color:var(--cyan);font-size:18px}
   .sk{margin-bottom:18px}
-  .sk:last-child{margin-bottom:0}
   .sk .l{display:flex;justify-content:space-between;font-size:14px;margin-bottom:8px}
   .sk .l b{color:var(--cyan);font-size:13px}
   .bar{height:6px;border-radius:99px;background:#16213f;overflow:hidden}
   .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+  .box .chips{margin-top:4px}
   @media(max-width:860px){.skills{grid-template-columns:1fr}}
 
   /* projects */
-  .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+  .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;align-items:start}
   .proj{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
   .proj:hover{transform:translateY(-5px);border-color:#2f5fc4;box-shadow:0 20px 50px -25px rgba(75,139,255,.6)}
   .thumb{position:relative;height:160px;overflow:hidden;display:grid;place-items:center;font-size:40px;font-weight:800;background:linear-gradient(135deg,rgba(75,139,255,.4),rgba(34,211,238,.25))}
@@ -116,8 +122,16 @@
   .proj .body{padding:24px;display:flex;flex-direction:column;flex:1}
   .kind{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:700}
   .proj h3{margin:6px 0 8px;font-size:21px;font-weight:800}
-  .proj p{margin:0 0 16px;color:var(--mute);font-size:15px;flex:1}
+  .proj p{margin:0 0 16px;color:var(--mute);font-size:15px}
   .more{margin-top:16px;font-size:14px;font-weight:700;color:var(--cyan)}
+  details.case{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+  details.case summary{cursor:pointer;color:var(--cyan);font-weight:700;font-size:14px;list-style:none}
+  details.case summary::-webkit-details-marker{display:none}
+  details.case summary::after{content:" +";}
+  details.case[open] summary::after{content:" −"}
+  details.case h5{margin:16px 0 4px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+  details.case p,details.case li{color:var(--mute);font-size:14px;margin:0 0 4px}
+  details.case ul{margin:0;padding-left:18px}
 
   /* education + certificates */
   .two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
@@ -137,12 +151,9 @@
   .ccard:first-child{border-color:#2b4a8a}
   .ccard h3{margin:0 0 12px;font-size:22px;font-weight:800}
   .ccard p{color:var(--mute);margin:0 0 20px}
-  .cline{display:flex;gap:10px;align-items:center;font-size:15px;margin:10px 0;color:var(--mute)}
+  .cline{display:flex;gap:10px;align-items:center;font-size:15px;margin:12px 0;color:var(--mute)}
   .cline a{color:var(--blue);font-weight:600}
   .cline a:hover{text-decoration:underline}
-  .socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-  .soc{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:11px;border:1px solid var(--line);background:#0b1226;font-size:14px;font-weight:600;transition:.2s}
-  .soc:hover{transform:translateY(-2px);border-color:var(--blue);color:#fff;background:rgba(75,139,255,.12)}
   @media(max-width:860px){.cgrid{grid-template-columns:1fr}}
 
   footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:14px}
@@ -177,7 +188,7 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
-        <li><a href="#certs">Certificates</a></li>
+        <li><a href="#certs">Achievements</a></li>
       </ul>
     </nav>
     <a href="#contact" class="btn p sm nav-cta">Let's Talk</a>
@@ -213,6 +224,9 @@
         <div class="eyebrow cy">Who I am</div>
         <h3 id="aboutTitle"></h3>
         <div id="aboutText"></div>
+        <div class="facts" id="facts"></div>
+        <div class="objective"><b>Career objective</b><p id="objective"></p></div>
+        <div class="chips" id="strengths" style="margin-bottom:24px"></div>
         <div class="btns" id="aboutBtns"></div>
       </div>
     </div>
@@ -228,13 +242,13 @@
   <section id="projects" class="alt"><div class="wrap">
     <div class="eyebrow">Selected work</div>
     <h2>Featured Projects</h2>
-    <p class="sub">A selection of projects I've built while learning.</p>
+    <p class="sub">Five builds so far: a health app, a graphics app, two management systems and a smart security concept.</p>
     <div class="projects" id="projectList"></div>
   </div></section>
 
   <section id="education"><div class="wrap two">
     <div><div class="eyebrow">Education</div><h2>Where I study</h2><div class="list" id="eduList"></div></div>
-    <div id="certs"><div class="eyebrow">Achievements</div><h2>Certificates &amp; more</h2><div class="list" id="achList"></div></div>
+    <div id="certs"><div class="eyebrow">Top moments</div><h2>Certificates &amp; more</h2><div class="list" id="achList"></div></div>
   </div></section>
 
   <section id="contact" class="alt"><div class="wrap">
@@ -246,7 +260,6 @@
         <h3>Contact Information</h3>
         <p>You can contact me through email or connect with me on my professional profiles.</p>
         <div id="cLines"></div>
-        <div class="socials" id="socials"></div>
       </div>
       <div class="ccard">
         <h3>Open to Opportunities</h3>
@@ -264,64 +277,94 @@
 
 <script>
 /* ============ EDIT ONLY THIS BLOCK ============
-   photo / logo / resume: put the file in the same folder as index.html and write its name.
-   level (0-100) in skills is MY PLACEHOLDER GUESS, change to your honest self-assessment. */
+   Skills: [name, level%] shows a bar, [name, null] shows a chip. Levels are placeholders, edit them. */
 const data = {
   name: "Akibur Rahman",
-  logo: "",                        // e.g. "logo.png" (optional, else initials)
+  logo: "",
   photo: "me.jpg",
-  resume: "",                      // e.g. "Akibur-Rahman-CV.pdf"
+  resume: "Akibur-Rahman-Resume.pdf",
   role: "Cyber Security Student & Aspiring Security Engineer",
   blurb: "I'm a CSE student at AIUB, Dhaka. I'm learning how systems break so I can help keep them safe, using Linux, networking and Python.",
   capRole: "Computer Science Student",
   interests: "Cyber Security + Linux",
   heroChips: ["Python", "Linux", "Networking", "Kotlin", "Java"],
-  aboutTitle: ["Learning how systems break. ", "Building to keep them safe."],   // [white part, cyan part]
+  aboutTitle: ["Learning how systems break. ", "Building to keep them safe."],
   about: [
-    "Cyber security is my major and my career goal. Linux, networking and Python are my toolkit, backed by Cisco IT Essentials (2024) and Getting Started with Cisco Packet Tracer (2026) certificates, while I learn how systems get attacked and defended.",
-    "I learn by building: MedLink (an Android health app), a C++ OpenGL graphics app, and Java and C# management systems.",
-    "Outside the screen I volunteer (KBFS certificates, BPS member), play cricket and football, and I'm a certified blood donor."
+    "I'm Akibur Rahman, a CSE student from Dhaka. Since childhood I've been curious about how technology and science work, and I like turning that curiosity into projects that actually run.",
+    "At AIUB I'm majoring in cyber security. The goal is simple: learn how systems get attacked, then use that knowledge to help defend them. Linux, networking and Python are my toolkit, backed by Cisco IT Essentials (2024) and Getting Started with Cisco Packet Tracer (2026) certificates.",
+    "Latest build: MedLink, an Android health app with five roles, built with Kotlin, Jetpack Compose, Cloud Firestore and Firebase Authentication. Before it came Journey by Bus, a four-scene OpenGL animation, plus hospital and university management systems.",
+    "I learn fast, stay disciplined, lead teams naturally, and I'm happiest when a hard problem is on the table. Beyond code: volunteer with KBFS, active member of BPS, cricket and football player, and a certified blood donor."
   ],
+  facts: [
+    ["Studying", "BSc in CSE, AIUB, cyber security major, 3rd year"],
+    ["Certified", "Cisco Packet Tracer (2026), IT Essentials (2024)"],
+    ["Based in", "Dhaka, Bangladesh"],
+    ["Languages", "Bengali and English"],
+    ["Interests", "Technology, business, gaming, space and the deep sea"],
+    ["Code in the open", "github.com/akibur-rahman99"]
+  ],
+  objective: "To build a career in cyber security, where I can combine my programming background with Linux and networking skills to understand how systems are attacked and help make them more secure, while continuing to grow as an engineer.",
+  strengths: ["Fast learner", "Disciplined and self-motivated", "Problem solving", "Team leadership", "Communication"],
   skills: [
-    { group: "Cyber Security", sub: "My major and my direction", items: [["Cyber security", 60], ["Linux", 60], ["Networking", 65], ["Cisco Packet Tracer", 70]] },
+    { group: "Cyber Security", sub: "My major and my direction", items: [["Cyber security", 60], ["Linux", 60], ["Networking", 65], ["Cisco Packet Tracer", 70], ["Cisco IT Essentials", null]] },
     { group: "Programming", sub: "Languages I build with", items: [["Python", 65], ["Java", 60], ["C++", 60], ["C#", 55], ["Kotlin", 55]] },
-    { group: "Front End", sub: "Interfaces for the web", items: [["HTML", 70], ["CSS", 65], ["React JS", 40]] },
-    { group: "Mobile & Cloud", sub: "Android and backend services", items: [["Jetpack Compose", 55], ["Firebase", 60], ["Firestore", 55]] },
-    { group: "Workflow", sub: "Version control", items: [["Git", 65], ["GitHub", 65]] },
-    { group: "Daily Tools", sub: "Documents and design", items: [["MS Word", 80], ["Excel", 70], ["PowerPoint", 75], ["Canva", 70]] }
+    { group: "Web", sub: "The front end", items: [["HTML", 70], ["CSS", 65], ["React JS", 40]] },
+    { group: "Mobile & Cloud", sub: "Android and Firebase", items: [["Jetpack Compose", 55], ["Firebase", 60], ["Cloud Firestore", 55], ["Firebase Authentication", null], ["Firebase AI Logic (Gemini)", null]] },
+    { group: "Version Control", sub: "Code in the open", items: [["Git", 65], ["GitHub", 65]] },
+    { group: "Tools", sub: "Day-to-day software", items: [["MS Word", 80], ["Excel", 70], ["PowerPoint", 75], ["Canva", 70], ["AI-assisted dev tools", null]] },
+    { group: "People", sub: "Soft skills", items: [["Communication", null], ["Teamwork & leadership", null], ["Problem solving", null], ["Event management", null], ["Volunteer coordination", null]] }
   ],
   projects: [
     { kind: "Android App", title: "MedLink", tech: ["Kotlin", "Android", "Firebase"], link: "", image: "",
-      desc: "An Android health app for Admin, Doctor, Nurse, Patient and Guardian roles. It books appointment and lab slots, runs a walk-in queue, tracks medicine adherence, and reads prescriptions with Gemini-powered OCR." },
-    { kind: "Graphics", title: "Journey by Bus", tech: ["C++", "OpenGL"], link: "", image: "",
-      desc: "A four-scene interactive graphics app. Buses and vehicles move through live wind and rain, and you steer the camera and objects with mouse and keyboard." },
+      desc: "An Android health app for Admin, Doctor, Nurse, Patient and Guardian roles. It books appointment and lab slots, runs a walk-in queue, tracks medicine adherence, and reads prescriptions with Gemini-powered OCR.",
+      goal: "One app for the whole patient journey: find the right department, book a slot, get seen, and keep taking the medicine.",
+      built: ["Symptom-to-department advisor", "Atomic slot booking for appointments and lab tests, so two people can never take the same slot", "Walk-in queue with Add to Queue and Today's Patients", "Medicine Score: morning, afternoon and night doses with 7-day, 30-day and 1-year trend graphs", "Guardian Invite, a read-only link for family members", "Doctor chat with text and images, Favorite Doctors and Doctors You've Visited", "Prescription OCR with Gemini 2.5 Flash through Firebase AI Logic", "Review insights for staff"],
+      stack: "Kotlin, Jetpack Compose, Cloud Firestore, Firebase Authentication, Firebase AI Logic",
+      evolved: "It began as MediConnect, a Doctor and Patient prescription and reminder app on PostgreSQL, Node.js and Flutter. I moved it to Kotlin and Firebase and grew it from two roles to five: Admin, Doctor, Nurse, Patient and Guardian.",
+      context: "Software build complete. Written up as my EEE 4103 capstone proposal at AIUB.",
+      next: "Nurse and technician lab queue display, direct lab result upload, cancel and reschedule for appointments and lab bookings, and per-test analytics for admins." },
+    { kind: "Graphics", title: "Journey by Bus", tech: ["C++", "OpenGL", "GLUT"], link: "", image: "",
+      desc: "A four-scene interactive graphics app. Buses and vehicles move through live wind and rain, and you steer the camera and objects with mouse and keyboard.",
+      goal: "Turn a bus journey into an interactive scene with live weather and full camera control, using C++ and OpenGL.",
+      built: ["Four scenes: urban road, hillside and river, rainy night, foggy bridge", "Bus and vehicle movement", "Real-time wind and rain", "Mouse and keyboard controls for the camera and objects"],
+      method: "I drew shapes in GeoGebra first to get exact coordinates, then converted them into C++ GLUT code in the glBegin / glVertex style.",
+      stack: "C++, OpenGL, GLUT, GeoGebra",
+      context: "Group project of four for the Computer Graphics course at AIUB." },
     { kind: "Management System", title: "Hospital Management System", tech: ["Java"], link: "", image: "",
-      desc: "A hospital system built to take friction out of daily operations, so staff can manage their tasks in one workflow." },
+      desc: "A hospital system built to take friction out of daily operations, so staff can manage their tasks in one smooth workflow.",
+      goal: "Take friction out of daily hospital operations so staff manage their tasks in one smooth workflow.",
+      stack: "Java" },
     { kind: "Management System", title: "University Management System", tech: ["C#"], link: "", image: "",
-      desc: "An admin system for student, teacher and staff data, fee records and CGPA view, with controlled data entry and removal." },
+      desc: "An admin system for student, teacher and staff data, fee records and CGPA view, with controlled data entry and removal.",
+      goal: "One admin system for student, teacher and staff records.",
+      built: ["Student, teacher and staff data", "Fee records and CGPA view", "Controlled data entry and removal"],
+      builtTitle: "What it does",
+      stack: "C#" },
     { kind: "IoT", title: "Advanced Doorbell System", tech: ["EEE", "IoT"], link: "", image: "",
-      desc: "A concept doorbell with camera support and smart features, built around safer, smarter visitor notifications." }
+      desc: "A concept doorbell with camera support and smart features, built around safer, smarter visitor notifications.",
+      goal: "Make visitor notifications smarter and safer.",
+      built: ["Camera support at the door", "Smart features and visitor notifications"],
+      builtTitle: "What it does",
+      context: "A concept design from the EEE / IoT side of my degree." }
   ],
   education: [
-    { title: "BSc in CSE, Cyber Security major", meta: "American International University-Bangladesh (AIUB) · CGPA 3.50 / 4.00", right: "2022 - now" },
-    { title: "HSC, Science", meta: "Cambrian College · Result: A+", right: "2022" },
-    { title: "SSC, Science", meta: "National Ideal School", right: "2020" }
+    { title: "BSc in CSE, Cyber Security major", meta: "American International University-Bangladesh (AIUB) · 3rd year · CGPA 3.50 / 4.00", right: "2022 - now" },
+    { title: "HSC, Science", meta: "Cambrian College, Dhaka Board · Result: A+", right: "2022" },
+    { title: "SSC, Science", meta: "National Ideal School, Dhaka Board", right: "2020" }
   ],
-  achievements: [                  // file: "cert1.pdf" or "cert1.jpg" adds a "View" link
-    { title: "Getting Started with Cisco Packet Tracer", meta: "Cisco Networking Academy", right: "Oct 2026", file: "cert-packet-tracer.pdf" },
-    { title: "Cisco IT Essentials", meta: "Cisco Networking Academy", right: "Apr 2024", file: "cert-it-essentials.pdf" },
-    { title: "Volunteer", meta: "KBFS certificates · Member of BPS", right: "", file: "" },
-    { title: "Sports", meta: "Prizes in Cricket and Football", right: "", file: "" },
+  achievements: [
+    { title: "Getting Started with Cisco Packet Tracer", meta: "Cisco Networking Academy", right: "19 Oct 2026", file: "cert-packet-tracer.pdf" },
+    { title: "IT Essentials", meta: "Cisco Networking Academy, via AIUB · PC hardware, Windows and Linux, networking basics, host and network security", right: "28 Apr 2024", file: "cert-it-essentials.pdf" },
+    { title: "HSC: A+", meta: "Science, Cambrian College", right: "2022", file: "" },
+    { title: "KBFS volunteer", meta: "Korean Bangladesh Friendship Society · volunteer certificates", right: "", file: "" },
+    { title: "BPS member", meta: "Bangladesh Patriot Society · events, communication, leadership, teamwork", right: "", file: "" },
+    { title: "Cricket and Football", meta: "Tournament prizes", right: "", file: "" },
     { title: "Blood donor", meta: "Certified blood donor", right: "", file: "" }
   ],
   oppText: "I'm interested in internships and in connecting with people working on security, networking and interesting technology projects.",
   email: "akibrr239@gmail.com",
-  links: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/akibur-rahman99" },
-    { label: "GitHub", href: "https://github.com/akibur-rahman99" },
-    { label: "WhatsApp", href: "https://wa.me/8801581460211" },
-    { label: "Instagram", href: "https://www.instagram.com/akib_rahman.ar" }
-  ]
+  github: "https://github.com/akibur-rahman99",
+  linkedin: "https://www.linkedin.com/in/akibur-rahman99"
 };
 /* ============ END EDIT BLOCK ============ */
 
@@ -332,13 +375,12 @@ const ICON = {
   Email: svg('<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>'),
   LinkedIn: svg('<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>'),
   GitHub: svg('<path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>'),
-  WhatsApp: svg('<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>'),
-  Instagram: svg('<rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>'),
   Download: svg('<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>'),
   Arrow: svg('<line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>')
 };
 const first = data.name.split(' ')[0];
 const initials = data.name.split(' ').map(w => w[0]).join('').slice(0, 2);
+const chip = t => `<span class="chip">${esc(t)}</span>`;
 
 // header, hero
 $('logo').innerHTML = (data.logo ? `<img src="${esc(data.logo)}" alt="${esc(data.name)} logo">` : `<i>${initials}</i>`) + `<span>${esc(data.name)}</span>`;
@@ -346,10 +388,9 @@ $('firstName').textContent = first;
 $('initials').textContent = initials; $('initials2').textContent = initials;
 $('role').textContent = data.role;
 $('blurb').textContent = data.blurb;
-$('heroChips').innerHTML = data.heroChips.map(t => `<span class="chip">${esc(t)}</span>`).join('');
-const photo = (el) => { if (data.photo) { const im = document.createElement('img'); im.src = data.photo; im.alt = data.name + ' profile photo'; im.onerror = () => im.remove(); el.prepend(im); } };
+$('heroChips').innerHTML = data.heroChips.map(chip).join('');
+const photo = el => { if (data.photo) { const im = document.createElement('img'); im.src = data.photo; im.alt = data.name + ' profile photo'; im.onerror = () => im.remove(); el.prepend(im); } };
 photo($('heroPhoto')); photo($('aboutPhoto'));
-
 const resumeBtn = data.resume ? `<a class="btn" href="${esc(data.resume)}" download>${ICON.Download}Download Resume</a>` : '';
 $('heroBtns').innerHTML = `<a class="btn p" href="#projects">Explore My Work ${ICON.Arrow}</a><a class="btn" href="#contact">Contact Me</a>${resumeBtn}`;
 
@@ -357,33 +398,52 @@ $('heroBtns').innerHTML = `<a class="btn p" href="#projects">Explore My Work ${I
 $('capRole').textContent = data.capRole; $('capName').textContent = data.name; $('interests').textContent = data.interests;
 $('aboutTitle').innerHTML = `${esc(data.aboutTitle[0])}<span class="cy">${esc(data.aboutTitle[1])}</span>`;
 $('aboutText').innerHTML = data.about.map(p => `<p>${esc(p)}</p>`).join('');
+$('facts').innerHTML = data.facts.map(([k, v]) => `<div class="fact"><small>${esc(k)}</small><span>${esc(v)}</span></div>`).join('');
+$('objective').textContent = data.objective;
+$('strengths').innerHTML = data.strengths.map(chip).join('');
 $('aboutBtns').innerHTML = `<a class="btn p" href="#projects">Explore My Projects</a><a class="btn" href="#contact">Get In Touch</a>`;
 
-// skills with bars
-$('skillList').innerHTML = data.skills.map(g =>
-  `<div class="box"><div class="top"><div><h3>${esc(g.group)}</h3><p>${esc(g.sub)}</p></div><span class="ico">✦</span></div>` +
-  g.items.map(([n, v]) => `<div class="sk"><div class="l"><span>${esc(n)}</span><b>${v}%</b></div><div class="bar"><i data-w="${v}" style="--w:${v}%"></i></div></div>`).join('') + `</div>`).join('');
-
-// projects
-$('projectList').innerHTML = data.projects.map(p => {
-  const t = p.title.split(' ').map(w => w[0]).join('').slice(0, 3);
-  const body = `<div class="thumb"><span>${esc(t)}</span>${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.title)}" onerror="this.remove()">` : ''}</div>
-    <div class="body"><div class="kind">${esc(p.kind)}</div><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p>
-    <div class="chips">${p.tech.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div>${p.link ? '<div class="more">View Project Details ↗</div>' : ''}</div>`;
-  return p.link ? `<a class="proj" href="${esc(p.link)}" target="_blank" rel="noopener">${body}</a>` : `<article class="proj">${body}</article>`;
+// skills: bars for numbers, chips for the rest
+$('skillList').innerHTML = data.skills.map(g => {
+  const bars = g.items.filter(i => i[1] != null).map(([n, v]) => `<div class="sk"><div class="l"><span>${esc(n)}</span><b>${v}%</b></div><div class="bar"><i data-w="${v}" style="--w:${v}%"></i></div></div>`).join('');
+  const chips = g.items.filter(i => i[1] == null).map(([n]) => chip(n)).join('');
+  return `<div class="box"><div class="top"><div><h3>${esc(g.group)}</h3><p>${esc(g.sub)}</p></div><span class="ico">✦</span></div>${bars}${chips ? `<div class="chips">${chips}</div>` : ''}</div>`;
 }).join('');
 
-// education, certificates
-const row = r => `<div class="row"><div><h4>${esc(r.title)}</h4><div class="m">${esc(r.meta)}</div></div><div>${r.right ? `<div class="r">${esc(r.right)}</div>` : ''}${r.file ? `<a class="view" href="${esc(r.file)}" target="_blank" rel="noopener">View ↗</a>` : ''}</div></div>`;
+// projects with expandable case study
+const sec = (t, inner) => `<h5>${esc(t)}</h5>${inner}`;
+const caseStudy = p => {
+  const parts = [
+    p.goal && sec('Goal', `<p>${esc(p.goal)}</p>`),
+    p.built && sec(p.builtTitle || 'What I built', `<ul>${p.built.map(b => `<li>${esc(b)}</li>`).join('')}</ul>`),
+    p.method && sec('Method', `<p>${esc(p.method)}</p>`),
+    p.stack && sec('Stack', `<p>${esc(p.stack)}</p>`),
+    p.evolved && sec('How it evolved', `<p>${esc(p.evolved)}</p>`),
+    p.context && sec('Context', `<p>${esc(p.context)}</p>`),
+    p.next && sec('Next', `<p>${esc(p.next)}</p>`)
+  ].filter(Boolean).join('');
+  return parts ? `<details class="case"><summary>Read the case study</summary>${parts}</details>` : '';
+};
+$('projectList').innerHTML = data.projects.map(p => {
+  const t = p.title.split(' ').map(w => w[0]).join('').slice(0, 3);
+  return `<article class="proj"><div class="thumb"><span>${esc(t)}</span>${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.title)}" onerror="this.remove()">` : ''}</div>
+    <div class="body"><div class="kind">${esc(p.kind)}</div><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p>
+    <div class="chips">${p.tech.map(chip).join('')}</div>
+    ${p.link ? `<a class="more" href="${esc(p.link)}" target="_blank" rel="noopener">View Project ↗</a>` : ''}${caseStudy(p)}</div></article>`;
+}).join('');
+
+// education, achievements
+const row = r => `<div class="row"><div><h4>${esc(r.title)}</h4><div class="m">${esc(r.meta)}</div></div><div>${r.right ? `<div class="r">${esc(r.right)}</div>` : ''}${r.file ? `<a class="view" href="${esc(r.file)}" target="_blank" rel="noopener">View certificate ↗</a>` : ''}</div></div>`;
 $('eduList').innerHTML = data.education.map(row).join('');
 $('achList').innerHTML = data.achievements.map(row).join('');
 
-// contact
-$('cLines').innerHTML = `<div class="cline">${ICON.Email}<span>Email:</span><a href="mailto:${esc(data.email)}">${esc(data.email)}</a></div>` +
-  data.links.filter(l => ['GitHub', 'LinkedIn'].includes(l.label)).map(l => `<div class="cline">${ICON[l.label] || ''}<span>${esc(l.label)}:</span><a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.label)} Profile ↗</a></div>`).join('');
-$('socials').innerHTML = data.links.map(l => `<a class="soc" href="${esc(l.href)}" target="_blank" rel="noopener">${ICON[l.label] || ''}${esc(l.label)}</a>`).join('');
+// contact: only email, GitHub, LinkedIn
+const cl = (icon, label, href, text) => `<div class="cline">${icon}<span>${label}:</span><a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a></div>`;
+$('cLines').innerHTML = cl(ICON.Email, 'Email', 'mailto:' + data.email, data.email) + cl(ICON.GitHub, 'GitHub', data.github, 'GitHub Profile ↗') + cl(ICON.LinkedIn, 'LinkedIn', data.linkedin, 'LinkedIn Profile ↗');
 $('oppText').textContent = data.oppText;
-$('contactBtns').innerHTML = `<a class="btn p" href="mailto:${esc(data.email)}">${ICON.Email}Send Me an Email</a>${resumeBtn}`;
+$('contactBtns').innerHTML = `<a class="btn p" href="mailto:${esc(data.email)}">${ICON.Email}Send Me an Email</a>` +
+  `<a class="btn" href="${esc(data.linkedin)}" target="_blank" rel="noopener">${ICON.LinkedIn}LinkedIn</a>` +
+  `<a class="btn" href="${esc(data.github)}" target="_blank" rel="noopener">${ICON.GitHub}GitHub</a>` + resumeBtn;
 $('foot').textContent = `© ${new Date().getFullYear()} ${data.name}. All rights reserved.`;
 
 // typing effect
@@ -401,7 +461,7 @@ const io = new IntersectionObserver(es => es.forEach(e => {
   e.target.classList.add('in');
   e.target.querySelectorAll('.bar i').forEach(b => b.style.width = b.dataset.w + '%');
   io.unobserve(e.target);
-}), { threshold: .12 });
+}), { threshold: .08 });
 document.querySelectorAll('section .eyebrow, section h2, section .sub, .box, .proj, .row, .ccard, .pcard, .about>div:last-child').forEach((el, n) => {
   el.classList.add('rv'); el.style.transitionDelay = (n % 3) * 90 + 'ms'; io.observe(el);
 });
