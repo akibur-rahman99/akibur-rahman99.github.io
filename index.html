@@ -114,7 +114,7 @@
   @media(max-width:860px){.skills{grid-template-columns:1fr}}
 
   /* projects */
-  .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px;align-items:start}
+  .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:24px;align-items:start}
   .proj{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
   .proj:hover{transform:translateY(-5px);border-color:#2f5fc4;box-shadow:0 20px 50px -25px rgba(75,139,255,.6)}
   .ic{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
