@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Akibur Rahman | Cyber Security Student Portfolio</title>
+<link rel="icon" type="image/svg+xml" href="logo.svg">
 <meta name="description" content="Akibur Rahman, CSE (Cyber Security) student at AIUB, Dhaka. Linux, networking, Python. Projects, skills, certificates.">
 <style>
   :root{--bg:#0a0f1f;--bg2:#0d1428;--card:#0f1830;--line:#1b2a4d;--fg:#eef2ff;--mute:#94a3c4;--blue:#4b8bff;--cyan:#22d3ee}
@@ -22,7 +23,8 @@
   .logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px}
   .logo span{white-space:nowrap}
   .logo i{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-style:normal;font-size:15px;color:#06101f;background:linear-gradient(135deg,var(--blue),var(--cyan))}
-  .logo img{height:38px}
+  .logo img{width:44px;height:44px;filter:drop-shadow(0 6px 14px rgba(75,139,255,.45));transition:transform .3s}
+  .logo:hover img{transform:rotate(-6deg) scale(1.07)}
   nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0}
   nav a{display:block;padding:6px 14px;border:1px solid transparent;border-radius:9px;color:var(--mute);font-size:15px;transition:.2s}
   nav a:hover{color:var(--fg)}
@@ -334,7 +336,7 @@
    Skills: [name, level%] shows a bar, [name, null] shows a chip. Levels are placeholders, edit them. */
 const data = {
   name: "Akibur Rahman",
-  logo: "",
+  logo: "logo.svg",
   photo: "me.jpg",
   resume: "Akibur-Rahman-Resume.pdf",
   resumePages: ["resume-page1.jpg", "resume-page2.jpg"],

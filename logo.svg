@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Akibur Rahman logo">
+  <defs>
+    <linearGradient id="g" x1="6" y1="3" x2="42" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4b8bff"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <!-- shield -->
+  <path d="M24 3 L42 10 V23 C42 34 34 42 24 45 C14 42 6 34 6 23 V10 Z" fill="url(#g)"/>
+  <!-- soft inner outline -->
+  <path d="M24 6.2 L39.2 12.1 V23 C39.2 32.4 32.6 39.5 24 42.3 C15.4 39.5 8.8 32.4 8.8 23 V12.1 Z" fill="none" stroke="#ffffff" stroke-opacity=".32" stroke-width="1"/>
+  <!-- A R monogram -->
+  <g fill="none" stroke="#06101f" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11.2 33.5 L17.6 14.5 L24 33.5"/>
+    <path d="M13.8 26.6 H21.4"/>
+    <path d="M28 33.5 V14.5 H33.2 Q38.8 14.5 38.8 19.7 Q38.8 24.9 33.2 24.9 H28"/>
+    <path d="M33.4 24.9 L38.6 33.5"/>
+  </g>
+</svg>
